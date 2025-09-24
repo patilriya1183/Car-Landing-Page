@@ -1,0 +1,51 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.main-container{
+    width: 100%;
+    height: 100vh;
+    background-image: url("images/daniel-jankovic-kgPg5-HWY4g-unsplash.jpg");
+    background-size: cover;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+}
+
+.d-1{
+    position: relative;
+}
+
+.head{
+    position: absolute;
+    right: 50px;
+    font-size: 35px;
+}
+
+.h-1{
+    top: 15px;
+}
+
+.h-2{
+    top: 50px;
+}
+
+.b-1{
+    position: absolute;
+    top: 95px;
+    right: 50px;
+    text-align: right;
+}
+
+.img-1{
+    position: absolute;
+    bottom: 95px;
+    right: 60px;
+}
+
+.b-2{
+    position: absolute;
+    bottom: 85px;
+    right: 62px;
+}
